@@ -76,4 +76,9 @@ The project uses a **synthetically generated dataset** containing 1,000 automobi
 - Business Data Analysis
 
 ## 👨‍💻 Author
+
+**Pranav Pradip Mane**
+
+**GitHub:** [pranavmane664](https://github.com/pranavmane664)
+
 BCA Graduate | Python | SQL | Data Analytics | Machine Learning
